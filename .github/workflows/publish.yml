@@ -81,8 +81,10 @@ jobs:
             echo "NPM_TAG=latest" >> "$GITHUB_ENV"
           fi
 
-      - name: Publish to npm (OIDC)
-        run: npm publish --provenance --tag "$NPM_TAG"
+      # Staged: the version only goes live after a maintainer approves it with 2FA
+      # on npmjs.com (Staged Packages) or via `npm stage approve <stage-id>`.
+      - name: Stage npm publish (OIDC)
+        run: npm stage publish --provenance --tag "$NPM_TAG"
 
       - name: Commit synced package files
         if: github.event.release.target_commitish == 'main' && github.repository == 'eclipse-aascw/xmlsax-typescript'

@@ -56,4 +56,6 @@ Use concise, imperative commit messages and explain why in the body for non-triv
 
 1. Create GitHub releases with v-prefixed semantic version tags only, for example v1.2.3 or v1.2.3-rc.1.
 2. The publish workflow derives the package version from the release tag and updates package.json and package-lock.json automatically before publishing to npm.
-3. After publish, the workflow commits version updates for package.json and package-lock.json back to main.
+3. The workflow stages the package on npm with `npm stage publish`; it does not go live on its own.
+4. A maintainer with publish access approves the staged version with 2FA, either on npmjs.com under Staged Packages or with `npm stage approve <stage-id>` (find the ID with `npm stage list xmlsax-typescript`). Use `npm stage reject <stage-id>` to discard it.
+5. After staging, the workflow commits version updates for package.json and package-lock.json back to main.
