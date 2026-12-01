@@ -1,5 +1,19 @@
 # Contributing Guide
 
+xmlsax-typescript is part of the [Eclipse AAS Core Works](https://projects.eclipse.org/projects/dt.aascw) project.
+
+## Eclipse Contributor Agreement
+
+Before your contribution can be accepted, you must electronically sign the
+[Eclipse Contributor Agreement (ECA)](https://www.eclipse.org/legal/ECA.php).
+To do so, create an [Eclipse Foundation account](https://accounts.eclipse.org/user/register)
+with the same email address you use for your git commits, and sign the ECA from your account page.
+The `eclipsefdn/eca` check on each pull request verifies this.
+
+## Security Issues
+
+Do not report vulnerabilities through public issues; see [SECURITY.md](SECURITY.md).
+
 ## Issues
 
 Please report bugs and feature requests through GitHub issues:
