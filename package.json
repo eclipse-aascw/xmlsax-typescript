@@ -1,6 +1,6 @@
 {
   "name": "xmlsax-typescript",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "One-pass, streaming (SAX-style) XML parser for TypeScript (Node.js & browsers)",
   "author": "Eclipse AAS Core Works contributors",
   "keywords": [
