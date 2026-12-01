@@ -85,7 +85,7 @@ jobs:
         run: npm publish --provenance --tag "$NPM_TAG"
 
       - name: Commit synced package files
-        if: github.event.release.target_commitish == 'main' && github.repository == 'aas-core-works/xmlsax-typescript'
+        if: github.event.release.target_commitish == 'main' && github.repository == 'eclipse-aascw/xmlsax-typescript'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"

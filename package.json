@@ -14,12 +14,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aas-core-works/xmlsax-typescript.git"
+    "url": "git+https://github.com/eclipse-aascw/xmlsax-typescript.git"
   },
   "bugs": {
-    "url": "https://github.com/aas-core-works/xmlsax-typescript/issues"
+    "url": "https://github.com/eclipse-aascw/xmlsax-typescript/issues"
   },
-  "homepage": "https://github.com/aas-core-works/xmlsax-typescript#readme",
+  "homepage": "https://github.com/eclipse-aascw/xmlsax-typescript#readme",
   "engines": {
     "node": ">=20"
   },

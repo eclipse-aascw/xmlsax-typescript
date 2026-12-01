@@ -3,7 +3,7 @@
 ## Issues
 
 Please report bugs and feature requests through GitHub issues:
-[https://github.com/aas-core-works/xmlsax-typescript/issues](https://github.com/aas-core-works/xmlsax-typescript/issues)
+[https://github.com/eclipse-aascw/xmlsax-typescript/issues](https://github.com/eclipse-aascw/xmlsax-typescript/issues)
 
 ## Before You Code
 
