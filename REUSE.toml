@@ -13,6 +13,8 @@ path = [
     "README.md",
     "CHANGELOG.md",
     "CONTRIBUTING.md",
+    "NOTICE.md",
+    "SECURITY.md",
     "tests/README.md",
     "package.json",
     "package-lock.json",
