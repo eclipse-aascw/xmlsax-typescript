@@ -27,6 +27,9 @@ Please report bugs and feature requests through GitHub issues:
 
 ## Local Setup
 
+CI runs tests on Node.js 22 and 24. Use Node.js 22.12.0 or later for fast-check.
+The published package still supports Node.js 20+.
+
 1. Install dependencies:
    npm ci
 2. Run all quality checks:
