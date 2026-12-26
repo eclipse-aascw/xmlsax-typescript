@@ -49,7 +49,7 @@ describe("fuzz", () => {
     "round-trips serialize -> parse -> serialize",
     { timeout: 10000 },
     () => {
-      fc.assert(
+      return fc.assert(
         fc.property(nodeArb, (node) => {
           const xml = serializeXml(node);
           const parsed = parseXmlString(xml);
@@ -64,7 +64,7 @@ describe("fuzz", () => {
     "preserves event sequence under chunking",
     { timeout: 10000 },
     () => {
-      fc.assert(
+      return fc.assert(
         fc.property(nodeArb, chunkSizesArb, (node, sizes) => {
           const xml = serializeXml(node);
           const single = collectEvents(xml);

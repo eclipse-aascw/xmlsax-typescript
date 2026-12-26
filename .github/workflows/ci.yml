@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [20, 22]
+        node-version: [22, 24]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -33,11 +33,11 @@ jobs:
         run: npm run lint
 
       - name: Unit tests (coverage gate)
-        if: matrix.node-version == 20
+        if: matrix.node-version == 22
         run: npm run test:coverage
 
       - name: Unit tests
-        if: matrix.node-version != 20
+        if: matrix.node-version != 22
         run: npm test
 
       - name: Integration tests
@@ -47,23 +47,23 @@ jobs:
         run: npm run test:fuzz
 
       - name: Build artifacts
-        if: matrix.node-version == 20
+        if: matrix.node-version == 22
         run: npm run build
 
       - name: Package dry-run
-        if: matrix.node-version == 20
+        if: matrix.node-version == 22
         run: npm pack --dry-run
 
       - name: ESM export smoke check
-        if: matrix.node-version == 20
+        if: matrix.node-version == 22
         run: node --input-type=module -e "const mod = await import('./dist/index.js'); if (!mod.XmlSaxParser) throw new Error('Missing XmlSaxParser export');"
 
       - name: CJS export smoke check
-        if: matrix.node-version == 20
+        if: matrix.node-version == 22
         run: node -e "const mod = require('./dist/index.cjs'); if (!mod.XmlSaxParser) { throw new Error('Missing XmlSaxParser export'); }"
 
       - name: Coveralls GitHub Action
-        if: matrix.node-version == 20
+        if: matrix.node-version == 22
         uses: coverallsapp/github-action@master
         with:
           github-token: ${{ github.token }}
